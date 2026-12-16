@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" font-family="Arial,sans-serif" fill="#f5f5f7">
+<style>@media(prefers-reduced-motion:no-preference){.lift{animation:lift 5s ease-in-out infinite}.pulse{animation:pulse 4s ease-in-out infinite}.type{animation:type 4s steps(32) both}}@keyframes lift{50%{transform:translateY(-6px)}}@keyframes pulse{50%{opacity:.45}}@keyframes type{from{width:0}to{width:400px}}</style>
+<defs><linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#14263e"/></linearGradient></defs><rect width="960" height="238" rx="22" fill="url(#bg)"/>
+<clipPath id="code"><rect class="type" width="400" height="238" x="576"/></clipPath>
+<g clip-path="url(#code)" font-family="monospace" opacity=".28" fill="#68b5ff" font-size="16"><text x="580" y="46">fun play(level: Level) {</text><text x="603" y="76">val state = level.load()</text><text x="603" y="172">state.save()</text><text x="580" y="202">}</text></g>
+<path stroke="#0a84ff" stroke-width="5" d="M48 61h52"/>
+<g class="lift"><path fill="#b9dafa" d="M752 93h94v8h9v17h8v41h-18v-9h-9v-9h-74v9h-9v9h-18v-41h8v-17h9z"/><path stroke="#102039" stroke-width="8" d="M758 118h26m-13-13v26"/><path fill="#0a84ff" d="M814 119h10v10h-10zm14-13h10v10h-10z"/></g>
+<g class="pulse" fill="#0a84ff"><path d="M692 98l11 12v17l-11 12-11-12v-17zM891 53l8 9v12l-8 9-8-9V62z"/><path stroke="#9adeff" d="M692 103v31m199-77v22M886 170h14m-7-7v14M735 50h10m-5-5v10"/></g><text x="46" y="130" font-size="55" fill="#f5f5f7" font-weight="700">Rodrigo Mizani</text><text x="48" y="174" font-size="23" fill="#c3d4e6" font-weight="400">Software Engineer | Architecture, Mobile &amp; AI</text></svg>
